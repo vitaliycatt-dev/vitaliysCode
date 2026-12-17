@@ -51,6 +51,14 @@
     .session-list{padding-left:1.2em;margin-top:12px}
     .session-list li{padding:4px 0 8px}
     .note{background:#f1eddf;border-radius:14px;padding:22px 24px}
+    .rates-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px;align-items:stretch}
+    .rate-card{background:var(--paper);border:1px solid #d5ded2;border-radius:16px;padding:clamp(22px,4vw,32px)}
+    .rate-card.featured{background:var(--pine);color:white;border-color:var(--pine)}
+    .rate-amount{font:normal clamp(42px,5vw,58px)/1 Georgia,serif;letter-spacing:-.04em;margin:9px 0 14px}
+    .rate-amount span{font:600 16px/1.3 system-ui,sans-serif;letter-spacing:0}
+    .rate-card ul{padding-left:1.2em;margin:0 0 18px}
+    .rate-card li{padding:3px 0 6px}
+    .rate-card .btn{margin-top:7px}
     .contact{background:var(--pine);color:white}
     .contact .btn{background:var(--accent);color:var(--ink)}
     .contact p{max-width:65ch}
@@ -65,6 +73,7 @@
       .brand{font-size:15px;line-height:1.2}
       .btn{padding:11px 15px}
       .hero,.split,.benefit-grid{grid-template-columns:1fr}
+      .rates-grid{grid-template-columns:1fr}
       .hero{gap:28px}
       .portrait img{height:360px;object-position:center 24%}
       .block{padding:38px 0}
@@ -78,7 +87,7 @@
       <a class="brand" href="index.html"><img src="images/neurofitness-logo-androgynous.png?v=3" alt="">Toronto Adaptive Personal Training and ABA</a>
       <div class="nav-actions">
         <a class="nav-secondary" href="index.html">Sport ABA for children</a>
-        <a class="nav-secondary" href="pricing.html">Pricing</a>
+        <a class="nav-secondary" href="#rates">Rates</a>
         <a class="btn" href="#contact">Free phone consultation</a>
       </div>
     </nav>
@@ -107,6 +116,33 @@
           <article class="benefit"><h3>Balance and coordination</h3><p>Practise stability, physical control and confidence for everyday activities.</p></article>
           <article class="benefit"><h3>Active aging and longevity</h3><p>Develop the fitness and movement routines that help you keep doing the activities you enjoy.</p></article>
           <article class="benefit"><h3>Healthy habits and hormone questions</h3><p>Regular activity can be part of a healthy lifestyle. I don’t provide hormone treatment or promise testosterone changes; speak with a healthcare professional about hormone concerns.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rates" class="band" aria-labelledby="rates-title">
+      <div class="wrap block">
+        <p class="kicker">Personal training rates</p>
+        <h2 id="rates-title">Rates and your first session.</h2>
+        <div class="rates-grid">
+          <article class="rate-card featured">
+            <p class="kicker">Standard rate</p>
+            <p class="rate-amount">$70 <span>per 60-minute session</span></p>
+            <p>Discounts are available when training 2–3 times per week. Get in touch to discuss the rate for your schedule.</p>
+            <p><strong>Start with a free 15-minute phone consultation.</strong></p>
+            <a class="btn warm" href="sms:+16478341369?&body=Hi%20Vitaliy%2C%20I%E2%80%99d%20like%20to%20book%20a%20free%2015-minute%20phone%20consultation%20about%20personal%20training.%20My%20name%20is%20____%2C%20and%20my%20goals%20are%3A%20">Book your free call</a>
+          </article>
+          <article class="rate-card">
+            <p class="kicker">Your first session</p>
+            <h3>A more in-depth starting point.</h3>
+            <p>Your first session includes:</p>
+            <ul>
+              <li>An in-depth fitness consultation.</li>
+              <li>A body assessment.</li>
+              <li>A nutrition assessment focused on your habits and goals.</li>
+              <li>A mini workout to get started.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
