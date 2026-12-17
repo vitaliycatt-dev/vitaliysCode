@@ -6,6 +6,7 @@
   <link rel="icon" type="image/png" href="images/neurofitness-logo-androgynous.png?v=3">
   <link rel="apple-touch-icon" href="images/neurofitness-logo-androgynous.png?v=3">
   <link rel="canonical" href="https://neurofitnesscoaching.ca/personal-training">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <title>Personal Training in Toronto | Strength, Fat Loss and Mobility | Vitaliy</title>
   <meta name="description" content="Personalized mobile personal training in Toronto for fat loss, muscle building, strength, mobility and healthy aging. CanFitPro-certified coach Vitaliy.">
   <meta property="og:title" content="Personal Training in Toronto | Vitaliy">
@@ -69,6 +70,11 @@
     .details-item[open] summary::after{content:'−'}
     .details-item p{max-width:75ch;margin:0 28px 17px 2px;color:#354e45}
     .faq{max-width:900px}
+    .service-area-copy{max-width:72ch}
+    .service-map{width:100%;height:clamp(320px,36vw,430px);border:1px solid #d5ded2;border-radius:14px;background:#f1efe5;z-index:0}
+    .area-label{background:none;border:0;box-shadow:none;color:#364f47;font:700 11px/1.1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.035em;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 4px #fff,1px 1px #fff;pointer-events:none}
+    .area-label span{display:block;transform:translate(-50%,-50%)}
+    .area-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:14px;font-size:15px}
     .contact{background:var(--pine);color:white}
     .contact .btn{background:var(--accent);color:var(--ink)}
     .contact p{max-width:65ch}
@@ -84,6 +90,7 @@
       .btn{padding:11px 15px}
       .hero,.split,.benefit-grid{grid-template-columns:1fr}
       .rates-grid{grid-template-columns:1fr}
+      .service-map{height:340px}
       .hero{gap:28px}
       .portrait img{height:360px;object-position:center 24%}
       .block{padding:38px 0}
@@ -230,6 +237,14 @@
       </div>
     </section>
 
+    <section class="wrap block" aria-labelledby="travel-title">
+      <p class="kicker">Travel area</p>
+      <h2 id="travel-title">Personal training across Toronto and the GTA.</h2>
+      <p class="service-area-copy">I travel from North York to clients across Toronto and the Greater Toronto Area, including Scarborough, Etobicoke, Richmond Hill and Mississauga, as well as parts of Vaughan and Markham. The map shows an approximate 30-kilometre travel radius from North York. Contact me with your location to confirm availability.</p>
+      <div id="personal-service-map" class="service-map" role="img" aria-label="Map of Toronto and the GTA showing an approximate 30-kilometre travel radius from North York, including Richmond Hill and Mississauga"></div>
+      <div class="area-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=North+York%2C+Toronto%2C+Ontario">View North York in Google Maps ↗</a><a href="#contact">Ask about your location</a></div>
+    </section>
+
     <section id="contact" class="contact">
       <div class="wrap block">
         <p class="kicker">Get in touch</p>
@@ -247,5 +262,16 @@
     <p><img class="footer-brand-mark" src="images/neurofitness-logo-androgynous.png?v=3" alt="">Toronto Personal Training and ABA · Toronto</p>
     <p><a href="index.html">Sport ABA</a> · <a href="https://www.facebook.com/profile.php?id=61597018996522">Facebook</a> · <a href="https://www.instagram.com/neurofitness_coaching/">Instagram</a></p>
   </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const serviceMap = L.map('personal-service-map', {scrollWheelZoom:false, minZoom:8, maxZoom:18}).setView([43.75, -79.45], 10);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(serviceMap);
+    const northYork = [43.765, -79.412];
+    L.circle(northYork, {radius:30000, color:'#21483e', weight:2, fillColor:'#739781', fillOpacity:.14}).addTo(serviceMap);
+    L.circleMarker(northYork, {radius:7, color:'#fff', weight:2, fillColor:'#21483e', fillOpacity:1}).addTo(serviceMap).bindTooltip('North York', {permanent:true, direction:'right'});
+    const serviceCities = [['Toronto',43.653,-79.383],['Scarborough',43.776,-79.231],['Etobicoke',43.654,-79.567],['Richmond Hill',43.882,-79.441],['Mississauga',43.589,-79.644],['Vaughan',43.837,-79.508],['Markham',43.856,-79.337]];
+    serviceCities.forEach(([name,lat,lng]) => L.marker([lat,lng], {icon:L.divIcon({className:'area-label', html:`<span>${name}</span>`, iconSize:[1,1]})}).addTo(serviceMap));
+    L.control.scale({metric:true, imperial:false}).addTo(serviceMap);
+  </script>
 </body>
 </html>
