@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neurofitnesscoaching.ca/sitemap.xml
