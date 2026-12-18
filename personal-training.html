@@ -240,8 +240,8 @@
     <section class="wrap block" aria-labelledby="travel-title">
       <p class="kicker">Travel area</p>
       <h2 id="travel-title">Personal training across Toronto and the GTA.</h2>
-      <p class="service-area-copy">I travel from North York to clients across Toronto and the Greater Toronto Area, including Scarborough, Etobicoke, Richmond Hill and Mississauga, as well as parts of Vaughan and Markham. The map shows an approximate 30-kilometre travel radius from North York. Contact me with your location to confirm availability.</p>
-      <div id="personal-service-map" class="service-map" role="img" aria-label="Map of Toronto and the GTA showing an approximate 30-kilometre travel radius from North York, including Richmond Hill and Mississauga"></div>
+      <p class="service-area-copy">I travel from North York to clients across Toronto and the Greater Toronto Area, including Scarborough, Etobicoke, Richmond Hill and Mississauga, as well as parts of Vaughan and Markham. The map shows an approximate 20-kilometre travel radius from North York. Contact me with your location to confirm availability.</p>
+      <div id="personal-service-map" class="service-map" role="img" aria-label="Map of Toronto and the GTA showing an approximate 20-kilometre travel radius from North York, including Richmond Hill and Mississauga"></div>
       <div class="area-links"><a href="https://www.google.com/maps/search/?api=1&amp;query=North+York%2C+Toronto%2C+Ontario">View North York in Google Maps ↗</a><a href="#contact">Ask about your location</a></div>
     </section>
 
@@ -267,7 +267,7 @@
     const serviceMap = L.map('personal-service-map', {scrollWheelZoom:false, minZoom:8, maxZoom:18}).setView([43.75, -79.45], 10);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(serviceMap);
     const northYork = [43.765, -79.412];
-    L.circle(northYork, {radius:30000, color:'#21483e', weight:2, fillColor:'#739781', fillOpacity:.14}).addTo(serviceMap);
+    L.circle(northYork, {radius:20000, color:'#21483e', weight:2, fillColor:'#739781', fillOpacity:.14}).addTo(serviceMap);
     L.circleMarker(northYork, {radius:7, color:'#fff', weight:2, fillColor:'#21483e', fillOpacity:1}).addTo(serviceMap).bindTooltip('North York', {permanent:true, direction:'right'});
     const serviceCities = [['Toronto',43.653,-79.383],['Scarborough',43.776,-79.231],['Etobicoke',43.654,-79.567],['Richmond Hill',43.882,-79.441],['Mississauga',43.589,-79.644],['Vaughan',43.837,-79.508],['Markham',43.856,-79.337]];
     serviceCities.forEach(([name,lat,lng]) => L.marker([lat,lng], {icon:L.divIcon({className:'area-label', html:`<span>${name}</span>`, iconSize:[1,1]})}).addTo(serviceMap));
