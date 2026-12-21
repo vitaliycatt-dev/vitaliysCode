@@ -97,25 +97,36 @@
       .hero h1{max-width:14ch}
     }
   </style>
+<link rel="stylesheet" href="/services.css">
 </head>
-<body>
-  <header>
-    <nav class="wrap" aria-label="Main navigation">
-      <a class="brand" href="index.html"><img src="images/neurofitness-logo-androgynous.png?v=3" alt="">Toronto Adaptive Personal Training and ABA</a>
-      <div class="nav-actions">
-        <a class="nav-secondary" href="index.html">Adaptive Fitness ABA</a>
-        <a class="btn" href="index.html#booking">Book Now</a>
-      </div>
-    </nav>
-  </header>
+<body class="adults">
+  <header class="service-header">
+  <div class="wrap topline">
+    <a class="identity" href="/"><img src="/images/neurofitness-logo-androgynous.png?v=3" width="42" height="42" alt="">Toronto Neurofitness</a>
+    <div class="actions">
+      <a class="rate-link" href="/personal-training#rates">Adult rates</a>
+      <a class="btn" href="#booking">Book a call</a>
+    </div>
+  </div>
+  <nav class="wrap services" aria-label="Choose a service">
+    <a class="aba" href="/">
+      <strong>Adaptive Fitness ABA</strong>
+      <small>Movement and play for children and young adults with autism</small>
+    </a>
+    <a class="adult" href="/personal-training" aria-current="true">
+      <strong>Personal training for adults</strong>
+      <small>Strength, mobility and weight management</small>
+    </a>
+  </nav>
+</header>
   <main>
     <section class="wrap hero" aria-labelledby="page-title">
       <div>
-        <p class="kicker">Personal training · Toronto</p>
+        <p class="kicker">Toronto &amp; GTA · One-on-one coaching</p>
         <h1 id="page-title">Personal training for adults</h1>
-        <p class="lede">Personal training for adults who want to lose fat, build muscle, get stronger, move more comfortably or feel more confident in their fitness routine.</p>
+        <p class="lede">Train with me at home or in the gym to build strength, improve mobility or work towards a weight goal.</p>
         <p>I’m Vitaliy, a CanFitPro-certified personal trainer and former GoodLife trainer. Whether you’re new to exercise, getting back into it, or ready to move past a plateau, we’ll start with your goals and build a plan around you.</p>
-        <a class="btn warm" href="sms:+16478341369?&body=Hi%20Vitaliy%2C%20I%E2%80%99d%20like%20to%20book%20a%20free%2015-minute%20phone%20consultation%20for%20personal%20training.%20My%20name%20is%20____%2C%20and%20my%20goals%20are%3A%20">Book a free 15-minute call</a>
+        <div class="section-links"><a class="btn warm" href="#booking">Book a free 15-minute call</a><a href="#rates">View adult training rates</a></div>
       </div>
       <figure class="portrait"><img src="images/vitaliy-portrait-new.jpg" alt="Vitaliy, personal trainer in Toronto" fetchpriority="high"></figure>
     </section>
@@ -177,7 +188,7 @@
             <p class="kicker">Standard rate</p>
             <p class="rate-amount">$70 <span>per 60-minute session</span></p>
             <p><strong>Start with a free 15-minute phone consultation.</strong></p>
-            <a class="btn warm" href="sms:+16478341369?&body=Hi%20Vitaliy%2C%20I%E2%80%99d%20like%20to%20book%20a%20free%2015-minute%20phone%20consultation%20about%20personal%20training.%20My%20name%20is%20____%2C%20and%20my%20goals%20are%3A%20">Book your free call</a>
+            <a class="btn warm" href="#booking">Book your free call</a>
           </article>
           <article class="rate-card">
             <p class="kicker">Your first session</p>
@@ -251,17 +262,20 @@
         <h2>Let’s talk about your goals.</h2>
         <p>Text Vitaliy at <a href="sms:+16478341369">647-834-1369</a> with your name, location and a brief description of your goals to book a free 15-minute phone consultation.</p>
         <div class="contact-actions">
-          <a class="btn" href="sms:+16478341369?&body=Hi%20Vitaliy%2C%20I%E2%80%99d%20like%20to%20book%20a%20free%2015-minute%20phone%20consultation%20for%20personal%20training.%20My%20name%20is%20____%2C%20my%20location%20is%20____%2C%20and%20my%20goals%20are%3A%20">Book a free phone call</a>
+          <a class="btn" href="sms:+16478341369?&body=Hi%20Vitaliy%2C%20I%E2%80%99d%20like%20to%20book%20a%20free%2015-minute%20phone%20consultation%20for%20personal%20training.%20My%20name%20is%20____%2C%20my%20location%20is%20____%2C%20and%20my%20goals%20are%3A%20">Text Vitaliy</a>
           <a href="tel:+16478341369">Call 647-834-1369</a>
-          <a href="index.html">Explore Adaptive Fitness ABA</a>
+          <a href="#booking">Request a call online</a>
         </div>
       </div>
     </section>
   </main>
-  <footer class="wrap">
-    <p><img class="footer-brand-mark" src="images/neurofitness-logo-androgynous.png?v=3" alt="">Toronto Personal Training and ABA · Toronto</p>
-    <p><a href="index.html">Adaptive Fitness ABA</a> · <a href="/pricing">Adaptive Fitness ABA pricing</a> · <a href="https://www.facebook.com/profile.php?id=61597018996522">Facebook</a> · <a href="https://www.instagram.com/neurofitness_coaching/">Instagram</a></p>
-  </footer>
+<dialog id="book" aria-labelledby="book-title"><form id="inquiry" method="dialog" data-service="Personal training for adults"><button type="button" class="dismiss" aria-label="Close booking form">×</button><p class="kicker">Personal training for adults</p><h2 id="book-title">Book a free 15-minute call</h2><label>Your name<input name="person" autocomplete="name" maxlength="100" required autofocus></label><label>Email or phone number<input name="contact" type="text" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="contact-hint"></label><small id="contact-hint">Enter whichever you’d like Vitaliy to reply to.</small><label for="inquiry-message">Message (optional)<textarea id="inquiry-message" name="message" rows="4" maxlength="1000" placeholder="What are your fitness goals and where would you like to train?"></textarea></label><input type="checkbox" name="botcheck" hidden tabindex="-1" aria-hidden="true"><button type="submit">Send inquiry</button><small>Vitaliy will reply by email or phone to arrange your call.</small><p id="send-error" role="alert" hidden>We couldn’t confirm your inquiry. Please try again, <a href="sms:+16478341369">text him</a>.</p></form><div id="ready" hidden><h3>Thanks for your inquiry.</h3><p>Your request has been sent. Vitaliy will get back to you shortly to arrange a call.</p><button type="button" class="dismiss">Done</button></div></dialog>
+<script src="/consultation.js" defer></script>
+  <footer class="wrap service-footer">
+  <div class="aba-links"><strong><a href="/">Adaptive Fitness ABA</a></strong><a href="/pricing">ABA pricing and supervision fees</a></div>
+  <div class="adult-links"><strong><a href="/personal-training">Personal training for adults</a></strong><a href="/personal-training#rates">Adult training rates</a></div>
+  <div class="social"><a href="https://www.facebook.com/profile.php?id=61597018996522">Facebook</a><a href="https://www.instagram.com/neurofitness_coaching/">Instagram</a></div>
+</footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script>
     const serviceMap = L.map('personal-service-map', {scrollWheelZoom:false, minZoom:8, maxZoom:18}).setView([43.75, -79.45], 10);
