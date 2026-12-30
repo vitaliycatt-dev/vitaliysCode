@@ -710,15 +710,14 @@ nav{padding:13px 0}
 <style>
 .service-header .home-actions a:not(.btn){display:flex;align-items:center;min-height:32px;text-underline-offset:3px}
 @media(max-width:440px){
- .service-header .home-actions{display:grid;grid-template-columns:auto auto;gap:0 10px;justify-items:center;font-size:13px}
- .service-header .home-actions .rate-link{max-width:none;white-space:nowrap}
- .service-header .home-actions .btn{grid-column:2;grid-row:1/3}
- .service-header .topline{padding:4px 0}
+ .service-header .home-actions{flex-direction:row;gap:10px;font-size:13px}
+ .service-header .home-actions .rate-link{max-width:50px;min-height:40px}
+ .service-header .topline{gap:6px}
 }
-@media(max-width:360px){
+@media(max-width:368px){
  .service-header .identity{font-size:14px;gap:4px}
  .service-header .identity img{width:26px;height:26px}
- .service-header .home-actions{column-gap:5px}
+ .service-header .home-actions{gap:6px}
  .service-header .home-actions .btn{padding:10px 6px}
 }
 </style>
