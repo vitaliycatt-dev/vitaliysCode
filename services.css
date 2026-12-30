@@ -51,11 +51,11 @@
  .service-header .actions{gap:13px;font-size:14px}
  .service-header .actions .btn{font-size:14px;padding:10px 12px}
  .service-header .services{gap:8px;padding-bottom:10px}
- .services a{padding:12px;justify-content:flex-start;gap:6px}
+ .services a{padding:10px 8px;min-height:48px;text-align:center}
  .services a::after{display:none}
  .services .aba strong,.services .adult strong{font-size:17px;text-wrap:balance}
  .services .aba strong{font-size:18px}
- .services small{font-size:12px}
+ .services small{display:none}
  .service-footer{flex-direction:column;gap:12px}
  .photo-stage .hero-photo{height:34svh;min-height:195px}
 }
@@ -64,8 +64,6 @@
  .service-header .actions{gap:7px}
  .service-header .actions .btn{padding:10px;font-size:13px}
  .service-header .identity{max-width:142px}
- .services strong{min-height:2.25em}
- .services a{padding:10px}
 }
 @media(max-width:365px){
  .service-header .actions{flex-direction:column-reverse;gap:6px}
