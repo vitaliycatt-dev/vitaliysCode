@@ -48,11 +48,11 @@
     .note{background:#f1eddf;border-radius:14px;padding:20px 22px;margin-top:24px}
     .supervision-intro{max-width:72ch}
     .supervision-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,6vw,70px);align-items:start;margin-top:30px}
-    .supervisor{display:grid;grid-template-columns:clamp(200px,23vw,260px) 1fr;column-gap:clamp(26px,5vw,58px);align-items:center;margin-top:44px;padding-top:40px;border-top:1px solid #cad3c6}
+    .supervisor{display:grid;grid-template-columns:clamp(200px,23vw,260px) 1fr;column-gap:clamp(26px,5vw,58px);align-items:center;margin-bottom:44px;padding-bottom:40px;border-bottom:1px solid #cad3c6}
     .supervisor img{display:block;grid-row:1 / 3;width:100%;height:auto;border-radius:16px}
     .supervisor-title{align-self:end}
     .supervisor .kicker{margin-bottom:8px;color:var(--muted)}
-    .supervisor h3{font:normal clamp(32px,3.6vw,44px)/1.08 Georgia,serif;letter-spacing:-.035em}
+    .supervisor h2{font:normal clamp(32px,3.6vw,44px)/1.08 Georgia,serif;letter-spacing:-.035em}
     .supervisor-bio{align-self:start;max-width:70ch}
     .supervisor-bio p:last-child{margin-bottom:0}
     ul{padding-left:1.2em;margin:0 0 16px}
@@ -73,10 +73,10 @@
       .brand{font-size:15px;line-height:1.2}
       .btn{padding:11px 15px}
       .price-grid,.supervision-grid{grid-template-columns:1fr}
-      .supervisor{grid-template-columns:clamp(88px,26vw,128px) 1fr;gap:20px;margin-top:30px;padding-top:30px}
+      .supervisor{grid-template-columns:clamp(88px,26vw,128px) 1fr;gap:20px;margin-bottom:30px;padding-bottom:30px}
       .supervisor img{grid-row:auto}
       .supervisor-title{align-self:center}
-      .supervisor h3{margin-bottom:0}
+      .supervisor h2{margin-bottom:0}
       .supervisor-bio{grid-column:1 / -1}
       .block{padding:38px 0}
     }
@@ -138,6 +138,18 @@
     </section>
 
     <section class="wrap block" aria-labelledby="supervision-fees">
+      <article class="supervisor" id="irene" aria-labelledby="supervisor-name">
+        <img src="/images/irene.jpg" width="1088" height="1445" alt="Irene, Adaptive Fitness ABA supervisor" loading="lazy">
+        <div class="supervisor-title">
+          <p class="kicker">Your ABA supervisor</p>
+          <h2 id="supervisor-name">Meet Irene</h2>
+        </div>
+        <div class="supervisor-bio">
+          <p>Irene is a strong advocate for making ABA therapy an enjoyable, engaging and meaningful experience for every client. She believes that through sport, children and youth can develop new skills while improving their physical well-being.</p>
+          <p>By incorporating movement, active play and sports into ABA therapy, Irene helps children build healthy habits and learn strategies for self-regulation. Playing games with peers also gives children a chance to practise cooperation and build meaningful social connections.</p>
+          <p>When a game gets challenging, children practise staying focused, following instructions and trying again. Over time, they build resilience and perseverance.</p>
+        </div>
+      </article>
       <div class="supervision-intro">
         <p class="kicker">Adaptive Fitness ABA</p>
         <h2 id="supervision-fees">Supervision schedule and fees</h2>
@@ -167,18 +179,6 @@
         <h3>Additional support</h3>
         <p>Additional services—such as extra supervision, preparation of a Letter of Recommendation, parent coaching, or school consultation—may be provided as needed following discussion and agreement with the parents.</p>
       </aside>
-      <article class="supervisor" id="irene" aria-labelledby="supervisor-name">
-        <img src="/images/irene.jpg" width="1088" height="1445" alt="Irene, Adaptive Fitness ABA supervisor" loading="lazy">
-        <div class="supervisor-title">
-          <p class="kicker">Your ABA supervisor</p>
-          <h3 id="supervisor-name">Meet Irene</h3>
-        </div>
-        <div class="supervisor-bio">
-          <p>Irene is a strong advocate for making ABA therapy an enjoyable, engaging and meaningful experience for every client. She believes that through sport, children and youth can develop new skills while improving their physical well-being.</p>
-          <p>By incorporating movement, active play and sports into ABA therapy, Irene helps children build healthy habits and learn strategies for self-regulation. Playing games with peers also gives children a chance to practise cooperation and build meaningful social connections.</p>
-          <p>When a game gets challenging, children practise staying focused, following instructions and trying again. Over time, they build resilience and perseverance.</p>
-        </div>
-      </article>
     </section>
 
     <section id="contact" class="contact">
