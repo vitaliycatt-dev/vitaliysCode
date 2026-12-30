@@ -57,7 +57,6 @@
  .services .aba strong{font-size:18px}
  .services small{display:none}
  .service-footer{flex-direction:column;gap:12px}
- .photo-stage .hero-photo{height:34svh;min-height:195px}
 }
 @media(max-width:530px){
  .service-header .actions .rate-link{font-size:13px;max-width:64px;text-align:center}
