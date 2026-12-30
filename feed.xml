@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Toronto Neurofitness | Parent guides</title>
+    <link>https://neurofitnesscoaching.ca/blog</link>
+    <atom:link href="https://neurofitnesscoaching.ca/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Practical ideas for movement, play and everyday routines for families with autistic children.</description>
+    <language>en-CA</language>
+    <item>
+      <title>10 ways to support your autistic child</title>
+      <link>https://neurofitnesscoaching.ca/blog</link>
+      <guid isPermaLink="false">10-ways-to-support-your-autistic-child</guid>
+      <pubDate>Wed, 30 Dec 2026 05:35:00 GMT</pubDate>
+      <description>Try small changes to games, transitions and daily routines that give your child more choice.</description>
+    </item>
+  </channel>
+</rss>
