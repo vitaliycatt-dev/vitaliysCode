@@ -47,6 +47,18 @@
     .notes ul{padding-left:20px}
     .notes li{margin:7px 0}
     footer{padding:24px 0}
+    #newsletter{background:var(--pine);color:#fff;padding:clamp(20px,4vw,34px);border-radius:16px;font-size:16px;margin-bottom:36px;scroll-margin-top:155px}
+    #newsletter h2{margin:0 0 14px;color:#f6ca92}
+    #newsletter a{color:inherit}
+    .join{display:flex;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
+    .join input,.join button{border:none;border-radius:9px;padding:14px;font:inherit;min-width:0}
+    .join input{flex:2 1 225px;width:100%;color:#173a33;background:white}
+    .join button{background:#f6ca92;color:#173a33;font-weight:700;cursor:pointer;flex:1 1 auto}
+    #newsletter :focus-visible{outline:3px solid white;outline-offset:3px}
+    .follow{display:flex;align-items:flex-start;gap:10px}
+    .follow input{flex:none;width:20px;height:20px;margin:3px 0 0}
+    #newsletter small{display:block;margin-top:16px;font-size:14px;line-height:1.6}
+    #news-status:not(:empty){margin:14px 0 0;font-weight:bold}
     @media(max-width:700px){
       body{font-size:17px}.mast .wrap{display:block}.mast svg{display:none}
       .tips li{padding:22px 0}.tips li::before{top:21px;width:34px;font-size:21px;line-height:34px}
@@ -54,7 +66,7 @@
       .by{font-size:14px}.jump{gap:8px 18px}
     }
     @media print{
-      .service-header,footer,.jump,.mast svg,.notes p{display:none!important}
+      #newsletter,.service-header,footer,.jump,.mast svg,.notes p{display:none!important}
       .mast,.mast .wrap,.copy,.science{display:block;background:white;color:black;width:100%;padding:0;margin:0}
       .mast *,.tips li::before{color:black}
       body{font:11pt/1.35 system-ui;background:white;color:black}
@@ -116,7 +128,7 @@
     <div class="copy">
       <p class="lead">Your child loves shooting baskets in the driveway. At the gym, they cover their ears and ask to leave. What changed?</p>
       <p>Think about the squeak of shoes, the echo of a bouncing ball and the pressure of a waiting line. Your child may still love basketball. Finding out what makes the driveway work can tell you more than asking them to try harder at the gym.</p>
-      <nav class="jump" aria-label="In this guide"><a href="#tips">Jump to the 10 tips</a><a href="#research">Brain research</a><a href="#sources">Sources</a></nav>
+      <nav class="jump" aria-label="In this guide"><a href="#tips">Jump to the 10 tips</a><a href="#research">Brain research</a><a href="#newsletter">Get new posts</a><a href="#sources">Sources</a></nav>
 
       <h2>Three common misconceptions</h2>
       <p><strong>“If they’re looking away, they aren’t listening.”</strong> Some children find it easier to listen while looking elsewhere. You can talk side by side while drawing or walking.</p>
@@ -156,6 +168,22 @@
       </ol>
       <p class="close"><strong>One thing to try this week</strong><br>Write down one moment your child enjoyed, what made it easier and what they asked for. Share that small discovery with someone who spends time with them.</p>
 
+      <section id="newsletter" aria-labelledby="news-heading">
+        <h2 id="news-heading">Get the next parent guide</h2>
+        <p>Reply to a confirmation email to join the free Toronto Neurofitness newsletter. I’ll email you when I publish a new post about movement, play or everyday routines.</p>
+        <form id="news-form" method="post">
+          <label for="news-email">Email address</label>
+          <div class="join">
+            <input type="email" id="news-email" name="email" required autocomplete="email" maxlength="254" pattern=".+@.+[.].+" placeholder="you@example.com">
+            <button type="submit" disabled>Join the newsletter</button>
+          </div>
+          <input hidden type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+          <label class="follow"><input type="checkbox" name="coaching">I’d also like Vitaliy to email me about in-home coaching. (Optional)</label>
+          <noscript>Please enable JavaScript or email Vitaliy below to join.</noscript>
+        </form>
+        <p id="news-status" role="status"></p>
+        <small>We use your email only for the updates and contact you request. To unsubscribe at any time, reply “unsubscribe” or <a href="mailto:vitaliy.t@live.com?subject=Unsubscribe">email Vitaliy</a>.</small>
+      </section>
       <section class="notes" id="sources">
         <h2>Sources and further reading</h2>
         <ul>
@@ -174,5 +202,6 @@
   <div class="adult-links"><strong><a href="/personal-training">Personal training for adults</a></strong><a href="/personal-training#rates">Adult training rates</a></div>
   <div class="social"><a href="/blog" aria-current="page">Blog</a><a href="https://www.facebook.com/profile.php?id=61597018996522">Facebook</a><a href="https://www.instagram.com/neurofitness_coaching/">Instagram</a></div>
 </footer>
+<script src="/consultation.js?v=2" defer></script>
 </body>
 </html>
